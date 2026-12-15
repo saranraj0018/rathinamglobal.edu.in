@@ -332,7 +332,7 @@ class HostelTransportKnowledgeService
             return self::$cachedFaqs;
         }
 
-        $path = storage_path('app/knowledge/hostel_transport.md');
+        $path = storage_path('data/assistant/hostel_transport.md');
         if (! file_exists($path)) {
             return [];
         }
